@@ -1,0 +1,49 @@
+name: Update GitHub receipt
+
+on:
+  schedule:
+    # Daily at 07:17 Bulgarian winter time / 08:17 summer time.
+    - cron: '17 5 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/receipt.yml'
+      - 'scripts/generate.mjs'
+      - 'tests/generate.test.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-receipt
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch GitHub metrics and regenerate SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RECEIPT_GITHUB_USER: biramentv-ux
+          RECEIPT_BRAND: DYRAKARMY
+        run: node scripts/generate.mjs
+      - name: Run checks
+        run: node --test tests/generate.test.mjs
+      - name: Commit updated graphic
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/receipt-light.svg assets/receipt-dark.svg assets/data.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(profile): refresh daily code receipt'
+            git push
+          fi

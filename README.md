@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**biramentv-ux/biramentv-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# DYRAKARMY | DEVELOPMENT LAB
 
-Here are some ideas to get you started:
+**Rust · C++ · Local AI · DJ Software · Games · Secure Messaging**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ☕ Developer's weekly code receipt
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/receipt-dark.svg" />
+  <img src="./assets/receipt-light.svg" alt="DyrakArmy GitHub activity receipt" width="460" />
+</picture>
+
+*Generated with one dependency-free Node.js script. Refreshed daily with GitHub Actions.*
+
+[My repositories](https://github.com/biramentv-ux?tab=repositories) · [DyrakArmy](https://dyrakarmy.online)
+
+</div>
