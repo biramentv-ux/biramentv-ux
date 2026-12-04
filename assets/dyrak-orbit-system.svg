@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="235" viewBox="0 0 1200 235" role="img" aria-label="ORBIT / DJ STUDIO: FOUR DECKS, AUDIO ENGINEERING, PERFORMANCE">
+<title>ORBIT / DJ STUDIO: FOUR DECKS, AUDIO ENGINEERING, PERFORMANCE</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1019"/><stop offset=".6" stop-color="#111d2a"/><stop offset="1" stop-color="#0a1220"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#f0a66d" stop-opacity=".24"/><stop offset="1" stop-color="#f0a66d" stop-opacity="0"/></radialGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1"><stop stop-color="#f0a66d" stop-opacity=".7"/><stop offset=".35" stop-color="#456071" stop-opacity=".25"/><stop offset="1" stop-color="#f0a66d" stop-opacity=".5"/></linearGradient>
+<pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3b5567" stroke-opacity=".24" stroke-width=".75"/></pattern>
+<filter id="soft"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect width="1200" height="235" rx="19" fill="url(#bg)"/>
+ <rect width="1200" height="235" rx="19" fill="url(#mesh)"/>
+ <rect x="16" y="16" width="1168" height="203" rx="15" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+ <path d="M16 48V16H262" fill="none" stroke="#f0a66d" stroke-width="3"/>
+ <path d="M1080 219H1184V166" fill="none" stroke="#f0a66d" stroke-width="3"/>
+ <path d="M42 188H688" stroke="#f0a66d" stroke-opacity=".33"/>
+ <rect x="43" y="35" width="47" height="28" rx="6" fill="#f0a66d" fill-opacity=".14" stroke="#f0a66d" stroke-opacity=".5"/>
+ <text x="66" y="55" font-size="15" font-weight="700" text-anchor="middle" fill="#f0a66d" font-family="Consolas,monospace">01</text>
+ <text x="108" y="55" font-size="15" letter-spacing="2.2" fill="#9ab0bd" font-family="Consolas,monospace">SYSTEM // SOUND SYSTEMS</text>
+ <text x="42" y="123" font-size="54" font-weight="900" letter-spacing="-2" fill="#f5f4f3" font-family="Arial,Helvetica,sans-serif">ORBIT / DJ STUDIO</text>
+ <text x="45" y="161" font-size="18" font-weight="600" letter-spacing="1.3" fill="#b9c9d0" font-family="Consolas,monospace">FOUR DECKS  /  AUDIO ENGINEERING  /  PERFORMANCE</text>
+ <text x="46" y="211" font-size="14.5" letter-spacing="2.4" fill="#f0a66d" font-family="Consolas,monospace">OPEN SYSTEM  /  SOURCE &amp; ROADMAP  ↗</text>
+ <ellipse cx="1033" cy="135" rx="270" ry="180" fill="url(#aura)"/>
+ <circle cx="1005" cy="124" r="109" fill="none" stroke="#f0a66d" stroke-opacity=".19" stroke-width="1.5" stroke-dasharray="8 12"/>
+ <circle cx="1005" cy="124" r="86" fill="none" stroke="#f0a66d" stroke-opacity=".5" stroke-width="1.5"/>
+ <path d="M801 127H1200" stroke="#f0a66d" stroke-opacity=".13"/>
+ <path d="M1005 0V230" stroke="#f0a66d" stroke-opacity=".13"/><polyline points="815.0,125.0 822.6,136.4 830.2,146.2 837.8,148.1 845.4,139.1 853.0,121.8 860.6,103.9 868.2,93.8 875.8,96.7 883.4,111.6 891.0,131.7 898.6,147.8 906.2,153.2 913.8,146.6 921.4,132.5 929.0,118.5 936.6,110.9 944.2,111.6 951.8,117.8 959.4,123.8 967.0,125.6 974.6,122.5 982.2,118.2 989.8,117.5 997.4,123.4 1005.0,134.4 1012.6,145.0 1020.2,148.5 1027.8,141.3 1035.4,125.0 1043.0,106.6 1050.6,94.7 1058.2,95.3 1065.8,108.6 1073.4,128.4 1081.0,145.8 1088.6,153.2 1096.2,148.4 1103.8,135.0 1111.4,120.5 1119.0,111.6 1126.6,111.0 1134.2,116.6 1141.8,123.0 1149.4,125.6 1157.0,123.2 1164.6,118.8 1172.2,117.2" fill="none" stroke="#f0a66d" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="1005" cy="124" r="60" fill="#0b1720" stroke="#f0a66d" stroke-width="9" stroke-opacity=".75"/><circle cx="1005" cy="124" r="25" fill="#f0a66d" fill-opacity=".2" stroke="#f0a66d" stroke-width="2"/>
+  <path d="M933 57L1077 191M1077 57L933 191" stroke="#f6d29e" stroke-opacity=".28" stroke-width="1.2"/>
+</svg>
