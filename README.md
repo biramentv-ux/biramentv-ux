@@ -97,9 +97,35 @@
 
 ---
 
+<a id="professional"></a>
+
+## 💼 04 / Professional identity · LinkedIn-ready
+
+<a href="./docs/LINKEDIN_PROFILE.md" title="Прочети професионалното представяне на български и английски">
+  <img src="./assets/lightcode-professional.svg" width="100%" alt="DYRAKARMY professional portfolio: Build. Teach. Protect. Independent developer, local AI and P2P." />
+</a>
+
+**Independent Software Developer · Local AI & Rust/C++ · Privacy-Oriented Communication · Open Education**
+
+Разработвам и изследвам самостоятелни софтуерни системи с акцент върху локалния AI, Rust/C++, директната комуникация, творческите технологии и технологичното образование. Подхождам към всеки проект с документация, автоматизирани проверки и ясно разграничение между прототип и готов продукт.
+
+| Направление | Проверими проекти и технологии |
+| :--- | :--- |
+| **Local AI & Systems** | [DYRAK AI Lab](https://huggingface.co/DyrakArmy), Rust/C++, модели за програмиране, оценяване и инструменти за агенти |
+| **Privacy & Communication** | [P2P Secure Messenger](https://github.com/biramentv-ux/p2p-pure), WebRTC, E2EE; без независим криптографски одит |
+| **Technology Education** | [Светлина и код](https://github.com/biramentv-ux/svetlina-i-kod), 27 курса, 6 пътеки, offline-first |
+| **Creative Engineering** | [ORBIT DJ Studio](https://github.com/biramentv-ux/reverse-en-), аудио обработка и MIDI/HID |
+| **Cross-platform & Interactive** | [dyrakDGram](https://github.com/biramentv-ux/dyrakDGram) и [Dyrak Racing](https://github.com/biramentv-ux/web-game-2multiple-) |
+
+**[📄 Професионално представяне за LinkedIn (BG/EN)](./docs/LINKEDIN_PROFILE.md)** · **[🎨 Авторски LinkedIn cover SVG](./assets/lightcode-linkedin-cover.svg)**
+
+<sub>LinkedIn профилът все още не е идентифициран с потвърден публичен адрес. Този раздел е подготвено портфолио, а не твърдение за извършени промени в LinkedIn.</sub>
+
+---
+
 <a id="network"></a>
 
-## 🔗 04 / One ecosystem, connected everywhere
+## 🔗 05 / One ecosystem, connected everywhere
 
 <div align="center">
 
@@ -112,7 +138,7 @@
 
 ---
 
-## ☕ 05 / The daily code receipt
+## ☕ 06 / The daily code receipt
 
 <div align="center">
 
