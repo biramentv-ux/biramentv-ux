@@ -9,6 +9,8 @@
   &nbsp;·&nbsp;
   <a href="https://dyrakarmy.online"><strong>DYRAKARMY ONLINE</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://huggingface.co/DyrakArmy"><strong>HUGGING FACE / AI LAB</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/biramentv-ux/biramentv-ux#-the-systems"><strong>THE SYSTEMS</strong></a>
 </div>
 
@@ -30,12 +32,22 @@ Four distinct directions. One independent development lab. These are engineering
   <img src="./assets/dyrak-racing-system.svg" width="100%" alt="System 03, Dyrak Racing. Real-time multiplayer racing, simulation physics, and real-city prototypes." />
 </a>
 
-<a href="https://github.com/biramentv-ux?tab=repositories" title="Explore public repositories and local AI engineering work">
+<a href="https://huggingface.co/DyrakArmy" title="Explore DyrakArmy on Hugging Face: AI models, datasets and Spaces">
   <img src="./assets/dyrak-ai-system.svg" width="100%" alt="System 04, Dyrak AI Lab. Local AI models, evaluation, and engineering research." />
 </a>
 
 <div align="center">
-  <sub>01 / ORBIT · 02 / DYRAKDGRAM · 03 / DYRAK RACING · 04 / LOCAL AI RESEARCH</sub>
+  <sub>01 / ORBIT · 02 / DYRAKDGRAM · 03 / DYRAK RACING · 04 / <a href="https://huggingface.co/DyrakArmy">HF AI LAB</a></sub>
+</div>
+
+---
+
+## ◈ THE AI HUB
+
+<div align="center">
+  <a href="https://huggingface.co/DyrakArmy"><img src="https://img.shields.io/badge/HUGGING%20FACE-DYRAKARMY-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="DyrakArmy Hugging Face profile" /></a>
+  <a href="https://github.com/biramentv-ux"><img src="https://img.shields.io/badge/GITHUB-BIRAMENTV--UX-161B22?style=for-the-badge&logo=github&logoColor=white" alt="DyrakArmy GitHub development profile" /></a>
+  <p><sub>GitHub: applications, source, quality assurance · Hugging Face: models, datasets, Spaces and AI research.</sub></p>
 </div>
 
 ---
