@@ -10,6 +10,7 @@
 
 **Knowledge for everyone · Privacy by design · Independent engineering**
 
+<a href="https://biramentv-ux.github.io/"><img src="https://img.shields.io/badge/LIVE_WEBSITE-biramentv--ux.github.io-ffb25c?style=for-the-badge&logo=githubpages&logoColor=black" alt="Open public DYRAKARMY website on GitHub Pages"/></a>
 <a href="https://github.com/biramentv-ux?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-0c0f16?style=for-the-badge&logo=github&logoColor=white" alt="Explore source repositories"/></a>
 <a href="https://huggingface.co/spaces/DyrakArmy/command-center"><img src="https://img.shields.io/badge/LIVE_COMMAND_CENTER-f28a1e?style=for-the-badge&logo=huggingface&logoColor=black" alt="Visit the Hugging Face Command Center"/></a>
 <a href="https://shkola.dyrakarmy.eu/"><img src="https://img.shields.io/badge/СВЕТЛИНА_И_КОД-0b6b64?style=for-the-badge" alt="Open Svetlina i Kod school"/></a>
@@ -133,6 +134,8 @@
 | :---: | :---: | :---: | :---: |
 | [Светлина и код](https://shkola.dyrakarmy.eu/) | [P2P Messenger](https://github.com/biramentv-ux/p2p-pure) | [GitHub](https://github.com/biramentv-ux?tab=repositories) | [Hugging Face](https://huggingface.co/DyrakArmy) |
 | [School source](https://github.com/biramentv-ux/svetlina-i-kod) | [Releases](https://github.com/biramentv-ux/p2p-pure-releases) | [DyrakArmy](https://dyrakarmy.online) | [AI COMMAND CENTER](https://huggingface.co/spaces/DyrakArmy/command-center) |
+
+**🌐 [Официално публично портфолио в GitHub Pages: biramentv-ux.github.io](https://biramentv-ux.github.io/)**
 
 </div>
 
