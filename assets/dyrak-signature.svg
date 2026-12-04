@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-label="DyrakArmy signature: Build, Test, Evolve">
+<title>DyrakArmy signature: Build, Test, Evolve</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09101b"/><stop offset="1" stop-color="#142332"/></linearGradient><linearGradient id="stroke" x2="1"><stop stop-color="#4ee6d7"/><stop offset=".5" stop-color="#dfad7a"/><stop offset="1" stop-color="#b8a5fb"/></linearGradient></defs>
+<rect x="0" y="0" width="1200" height="112" rx="12" fill="url(#bg)"/><rect x="12" y="12" width="1176" height="88" rx="9" fill="none" stroke="#496779" stroke-opacity=".45"/>
+<path d="M45 31V81H63C85 81 95 69 95 57S85 31 63 31Z" fill="none" stroke="url(#stroke)" stroke-width="7"/><path d="M51 48V64H68C76 64 79 60 79 56S76 48 68 48Z" fill="none" stroke="#56e4d7" stroke-width="3"/>
+<text x="121" y="52" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="900" fill="#f4f2ee" letter-spacing="2">DYRAKARMY</text><text x="123" y="77" font-family="Consolas,monospace" font-size="13" letter-spacing="2.2" fill="#9eafbc">INDEPENDENT SOFTWARE RESEARCH &amp; DEVELOPMENT</text>
+<text x="1151" y="54" text-anchor="end" font-family="Consolas,monospace" font-size="17" letter-spacing="2.6" fill="#e6bb93">BUILD. TEST. EVOLVE.</text><text x="1151" y="79" text-anchor="end" font-family="Consolas,monospace" font-size="12" letter-spacing="2" fill="#81c6c6">SIGNAL END / 001</text>
+</svg>
