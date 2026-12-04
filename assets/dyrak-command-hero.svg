@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="DyrakArmy premium engineering command center banner">
+<title>DyrakArmy premium engineering command center banner</title>
+<defs>
+<linearGradient id="space" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#070b13"/><stop offset=".54" stop-color="#101b29"/><stop offset="1" stop-color="#07111b"/></linearGradient>
+<radialGradient id="ember"><stop stop-color="#fa945a" stop-opacity=".42"/><stop offset="1" stop-color="#f49a53" stop-opacity="0"/></radialGradient>
+<radialGradient id="aqua"><stop stop-color="#30e4cf" stop-opacity=".19"/><stop offset="1" stop-color="#30e4cf" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdfae"/><stop offset=".48" stop-color="#ed9356"/><stop offset="1" stop-color="#aa4a36"/></linearGradient>
+<pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#304254" stroke-width=".7" opacity=".34"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="line" x1="0" x2="1"><stop stop-color="#39e5d6"/><stop offset=".45" stop-color="#ffb275"/><stop offset="1" stop-color="#b68bfa"/></linearGradient>
+</defs>
+<rect width="1200" height="500" fill="url(#space)"/>
+<rect width="1200" height="500" fill="url(#grid)"/>
+<ellipse cx="1040" cy="235" rx="300" ry="260" fill="url(#ember)"/>
+<ellipse cx="155" cy="465" rx="330" ry="185" fill="url(#aqua)"/>
+<path d="M0 10H1200M0 490H1200" stroke="#4a6870" stroke-opacity=".44"/>
+<rect x="22" y="23" width="1156" height="454" rx="18" fill="none" stroke="#5b7382" stroke-opacity=".48"/>
+<path d="M22 104H1178M22 406H1178" stroke="#6b8190" stroke-opacity=".3"/>
+<path d="M22 23H265M22 477H330" stroke="#59e9d8" stroke-width="2.5"/>
+<path d="M964 23H1178M956 477H1178" stroke="#e9a978" stroke-width="2.5"/>
+<circle cx="55" cy="63" r="5" fill="#63edd7"/>
+<circle cx="74" cy="63" r="5" fill="#edb27e" opacity=".8"/>
+<circle cx="93" cy="63" r="5" fill="#ae9afa" opacity=".8"/>
+<text x="116" y="69" fill="#aec6d1" font-family="Consolas,Menlo,monospace" font-size="15" letter-spacing="2">DYRAK // PRIVATE DEVELOPMENT LAB</text>
+<text x="1135" y="69" text-anchor="end" fill="#bed0d8" font-family="Consolas,Menlo,monospace" font-size="15" letter-spacing="2">CONTROL SYSTEM 001</text>
+<path d="M64 143H121" stroke="#53e7d6" stroke-width="4"/>
+<text x="64" y="158" fill="#8ec4c7" font-family="Consolas,Menlo,monospace" font-size="17" letter-spacing="3.8">INDEPENDENT SYSTEMS ENGINEERING</text>
+<text x="58" y="253" fill="#f3f5f4" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="100" letter-spacing="-5.5">DYRAKARMY</text>
+<text x="65" y="307" fill="#f0bd95" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="32" letter-spacing="5">BUILT BEYOND THE TEMPLATE.</text>
+<path d="M66 331H630" stroke="url(#line)" stroke-width="2" opacity=".85"/>
+<text x="66" y="365" fill="#b7c8d1" font-family="Consolas,Menlo,monospace" font-size="17" letter-spacing="1.5">AUDIO  /  INTELLIGENCE  /  WORLDS  /  COMMS</text>
+<text x="62" y="444" fill="#9fb4c0" font-family="Consolas,Menlo,monospace" font-size="15" letter-spacing="2.2">FOUR DOMAINS. ONE LAB. INFINITE ITERATION.</text>
+<rect x="788" y="114" width="340" height="268" rx="24" fill="#101d2a" fill-opacity=".26" stroke="#49697c" stroke-opacity=".2"/>
+<circle cx="961" cy="246" r="177" fill="none" stroke="#e5a377" stroke-opacity=".13" stroke-width="1.5"/>
+<circle cx="961" cy="246" r="150" fill="none" stroke="#f3b77f" stroke-opacity=".64" stroke-width="1.5" stroke-dasharray="88 18 5 17"/>
+<circle cx="961" cy="246" r="132" fill="none" stroke="#45e6d3" stroke-opacity=".52" stroke-width="2" stroke-dasharray="4 14"/>
+<circle cx="961" cy="246" r="103" fill="#121e2c" fill-opacity=".6" stroke="#b48b7a" stroke-opacity=".6" stroke-width="2"/>
+<circle cx="961" cy="246" r="88" fill="none" stroke="#f7ad72" stroke-opacity=".27" stroke-width="14" filter="url(#glow)"/>
+<path d="M905 170H953C1005 170 1037 203 1037 246S1005 323 953 323H905Z" fill="none" stroke="url(#metal)" stroke-width="23" stroke-linejoin="round"/>
+<path d="M914 215V280M937 214H959C982 214 998 228 998 246S982 278 959 278H937" fill="none" stroke="#51e9db" stroke-width="9" stroke-linecap="round"/>
+<path d="M962 48V74M962 416V443M760 246H786M1137 246H1161" stroke="#68e9d7" stroke-width="2"/>
+<circle cx="961" cy="96" r="5" fill="#f9b985"/><circle cx="1111" cy="246" r="5" fill="#5cf1df"/><circle cx="811" cy="246" r="5" fill="#f9b985"/>
+<text x="1166" y="451" text-anchor="end" fill="#d5aa8b" font-family="Consolas,Menlo,monospace" font-size="14">SIGNAL / ACTIVE</text>
+</svg>
