@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="235" viewBox="0 0 1200 235" role="img" aria-label="DYRAK RACING: REAL-TIME MULTIPLAYER, 3D PHYSICS, CITIES">
+<title>DYRAK RACING: REAL-TIME MULTIPLAYER, 3D PHYSICS, CITIES</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1019"/><stop offset=".6" stop-color="#111d2a"/><stop offset="1" stop-color="#0a1220"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#b9a2ff" stop-opacity=".24"/><stop offset="1" stop-color="#b9a2ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1"><stop stop-color="#b9a2ff" stop-opacity=".7"/><stop offset=".35" stop-color="#456071" stop-opacity=".25"/><stop offset="1" stop-color="#b9a2ff" stop-opacity=".5"/></linearGradient>
+<pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3b5567" stroke-opacity=".24" stroke-width=".75"/></pattern>
+<filter id="soft"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect width="1200" height="235" rx="19" fill="url(#bg)"/>
+ <rect width="1200" height="235" rx="19" fill="url(#mesh)"/>
+ <rect x="16" y="16" width="1168" height="203" rx="15" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+ <path d="M16 48V16H262" fill="none" stroke="#b9a2ff" stroke-width="3"/>
+ <path d="M1080 219H1184V166" fill="none" stroke="#b9a2ff" stroke-width="3"/>
+ <path d="M42 188H688" stroke="#b9a2ff" stroke-opacity=".33"/>
+ <rect x="43" y="35" width="47" height="28" rx="6" fill="#b9a2ff" fill-opacity=".14" stroke="#b9a2ff" stroke-opacity=".5"/>
+ <text x="66" y="55" font-size="15" font-weight="700" text-anchor="middle" fill="#b9a2ff" font-family="Consolas,monospace">03</text>
+ <text x="108" y="55" font-size="15" letter-spacing="2.2" fill="#9ab0bd" font-family="Consolas,monospace">SYSTEM // INTERACTIVE WORLDS</text>
+ <text x="42" y="123" font-size="62" font-weight="900" letter-spacing="-2" fill="#f5f4f3" font-family="Arial,Helvetica,sans-serif">DYRAK RACING</text>
+ <text x="45" y="161" font-size="18" font-weight="600" letter-spacing="1.3" fill="#b9c9d0" font-family="Consolas,monospace">REAL-TIME MULTIPLAYER  /  3D PHYSICS  /  CITIES</text>
+ <text x="46" y="211" font-size="14.5" letter-spacing="2.4" fill="#b9a2ff" font-family="Consolas,monospace">OPEN SYSTEM  /  SOURCE &amp; ROADMAP  ↗</text>
+ <ellipse cx="1033" cy="135" rx="270" ry="180" fill="url(#aura)"/>
+ <circle cx="1005" cy="124" r="109" fill="none" stroke="#b9a2ff" stroke-opacity=".19" stroke-width="1.5" stroke-dasharray="8 12"/>
+ <circle cx="1005" cy="124" r="86" fill="none" stroke="#b9a2ff" stroke-opacity=".5" stroke-width="1.5"/>
+ <path d="M801 127H1200" stroke="#b9a2ff" stroke-opacity=".13"/>
+ <path d="M1005 0V230" stroke="#b9a2ff" stroke-opacity=".13"/><path d="M854 183L947 60L1069 60L1154 180L1081 204L1030 125L989 125L944 202Z" fill="#b9a2ff" fill-opacity=".13" stroke="#b9a2ff" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M950 187L1003 91L1040 91L1107 188" fill="none" stroke="#e3d6fd" stroke-opacity=".85" stroke-width="4" stroke-dasharray="14 12"/>
+  <path d="M845 198L932 86M1160 198L1075 86" stroke="#b9a2ff" stroke-opacity=".25" stroke-width="2"/>
+  <rect x="975" y="118" width="68" height="39" rx="15" fill="#202138" stroke="#b9a2ff" stroke-width="3"/>
+  <circle cx="988" cy="162" r="10" fill="#b9a2ff"/><circle cx="1029" cy="162" r="10" fill="#b9a2ff"/>
+</svg>
