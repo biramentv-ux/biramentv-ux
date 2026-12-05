@@ -1,18 +1,18 @@
 {
   "owner": "biramentv-ux",
   "brand": "DYRAKARMY",
-  "from": "2026-11-28",
-  "to": "2026-12-04",
-  "updatedAt": "2026-12-04T05:58:41.486Z",
+  "from": "2026-11-29",
+  "to": "2026-12-05",
+  "updatedAt": "2026-12-05T14:24:16.628Z",
   "metrics": {
-    "stars": 4,
-    "reposActive": 5,
-    "commits": 1723,
-    "prsMerged": 186,
+    "stars": 2,
+    "reposActive": 8,
+    "commits": 1529,
+    "prsMerged": 176,
     "prsReviewed": 0,
     "issuesClosed": 0,
-    "threadsActive": 5,
-    "repos": 9
+    "threadsActive": 4,
+    "repos": 10
   },
   "source": "GitHub REST API: public/indexed data"
 }
