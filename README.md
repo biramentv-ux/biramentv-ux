@@ -13,6 +13,7 @@
 <a href="https://biramentv-ux.github.io/"><img src="https://img.shields.io/badge/LIVE_WEBSITE-biramentv--ux.github.io-ffb25c?style=for-the-badge&logo=githubpages&logoColor=black" alt="Open public DYRAKARMY website on GitHub Pages"/></a>
 <a href="https://github.com/biramentv-ux?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_PROJECTS-0c0f16?style=for-the-badge&logo=github&logoColor=white" alt="Explore source repositories"/></a>
 <a href="https://huggingface.co/spaces/DyrakArmy/command-center"><img src="https://img.shields.io/badge/LIVE_COMMAND_CENTER-f28a1e?style=for-the-badge&logo=huggingface&logoColor=black" alt="Visit the Hugging Face Command Center"/></a>
+<a href="https://dyrakarmy.online/"><img src="https://img.shields.io/badge/P2P_SECURE_MESSENGER-LIVE_WEB_APP-0b6b64?style=for-the-badge" alt="Open P2P Secure Messenger official website"/></a>
 <a href="https://shkola.dyrakarmy.eu/"><img src="https://img.shields.io/badge/СВЕТЛИНА_И_КОД-0b6b64?style=for-the-badge" alt="Open Svetlina i Kod school"/></a>
 
 <sub>🇧🇬 България · 🌍 Building accessible, local-first software and learning experiences.</sub>
@@ -33,7 +34,7 @@
   <img src="./assets/lightcode-p2p.svg" width="100%" alt="P2P Secure Messenger. Peer-to-peer messaging, end-to-end encryption and no account requirement." />
 </a>
 
-**[🔐 P2P Secure Messenger](https://github.com/biramentv-ux/p2p-pure)** · [Public releases](https://github.com/biramentv-ux/p2p-pure-releases)
+**[🔐 P2P Secure Messenger](https://github.com/biramentv-ux/p2p-pure)** · **[🌐 Отвори приложението / Live app](https://dyrakarmy.online/)** · [📦 Издания / Releases](https://github.com/biramentv-ux/p2p-pure-releases)
 
 Месинджър с акцент върху директни WebRTC връзки, криптиране от край до край и идентичност без телефонен номер. Свързване чрез QR, кодове, Bluetooth и други механизми; браузърни и настолни клиенти. **Разработка в развитие: криптографията няма независим одит; някои сценарии използват незадължителна сигнализация/relay.**
 
