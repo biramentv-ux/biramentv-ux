@@ -26,9 +26,9 @@
 
 ## ✨ 01 / Светлина и свобода · Featured projects
 
-**Два проекта, една идея:** знанието трябва да е достъпно, а личната комуникация трябва да остава под контрола на хората.
+**Три проекта, една идея:** достъпно образование, проверима информация и контрол върху личната комуникация.
 
-*Two projects, one principle: access to knowledge and control over personal communication.*
+*Three projects, one principle: access to knowledge, source-based information and control over personal communication.*
 
 <a href="https://github.com/biramentv-ux/p2p-pure" title="P2P Secure Messenger — source, documentation and development">
   <img src="./assets/lightcode-p2p.svg" width="100%" alt="P2P Secure Messenger. Peer-to-peer messaging, end-to-end encryption and no account requirement." />
@@ -49,6 +49,14 @@
 Безплатна школа на български с **27 курса в шест учебни пътеки**: VJ, AI, reverse engineering, програмиране, системно програмиране и уеб/игри. Учебното съдържание се сглобява в самостоятелен HTML файл за работа офлайн; напредъкът остава локално в браузъра.
 
 *A Bulgarian-language learning project with an offline-capable single-file experience and no mandatory registration.*
+
+### 🗞️ [Векът на ИИ · The AI Age](https://vekat-na-ai.vercel.app/)
+
+Публична технологична медия на български за ИИ новини, изследвания и модели с преки източници. Включва независими сравнения, интерактивен хардуерен калкулатор и учебни модули.
+
+*Public Bulgarian AI technology publication, with source-attributed reporting, independent benchmark comparisons and interactive learning.*
+
+**[🌐 Отвори сайта / Live publication](https://vekat-na-ai.vercel.app/)** · [Независими тестове / Benchmarks](https://vekat-na-ai.vercel.app/benchmarks.html) · [ИИ училище / AI school](https://vekat-na-ai.vercel.app/school.html)
 
 ---
 
