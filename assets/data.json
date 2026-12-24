@@ -1,13 +1,13 @@
 {
   "owner": "biramentv-ux",
   "brand": "DYRAKARMY",
-  "from": "2026-12-17",
-  "to": "2026-12-23",
-  "updatedAt": "2026-12-23T12:21:18.731Z",
+  "from": "2026-12-18",
+  "to": "2026-12-24",
+  "updatedAt": "2026-12-24T12:30:19.438Z",
   "metrics": {
     "stars": 2,
-    "reposActive": 1,
-    "commits": 0,
+    "reposActive": 2,
+    "commits": 3,
     "prsMerged": 0,
     "prsReviewed": 0,
     "issuesClosed": 0,
